@@ -11,20 +11,20 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/launch/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/launch/favicon.png">
   <link rel="apple-touch-icon" href="/assets/launch/apple-touch-icon.png">
-  <link rel="stylesheet" href="/cryptobeam/site.css">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="Caffeinated Dad home"><img src="/assets/launch/brand.webp" alt="Caffeinated Dad" width="660" height="103" fetchpriority="high"></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/" aria-label="Caffeinated Dad home"><img src="/assets/launch/brand.webp" alt="Caffeinated Dad" width="660" height="103"></a>
     <nav class="site-nav" aria-label="Main navigation"><a href="/cryptobeam/">CryptoBeam</a><a href="/cryptobeam/privacy/">Privacy</a><a href="/cryptobeam/support/" aria-current="page">Support</a></nav>
   </header>
-
-  <main class="wrap">
-    <header class="page-intro">
+  <main class="doc" id="main">
+    <header>
       <div class="product-lockup">
-        <img src="../../assets/cryptobeam-icon.png" alt="CryptoBeam app icon" width="58" height="58">
+        <img src="/assets/cryptobeam-icon.png" alt="" width="58" height="58">
         <div>
-          <p class="eyebrow">CryptoBeam</p>
+          <p>CryptoBeam</p>
           <h1>Support</h1>
         </div>
       </div>
@@ -37,16 +37,14 @@
     </header>
 
     <section class="content-section" aria-labelledby="contact-support">
-      <div class="card">
-        <h2 id="contact-support">Contact</h2>
-        <p>Email CryptoBeam support at:</p>
-        <p><a class="email-link" href="mailto:support@caffeinateddad.dev">support@caffeinateddad.dev</a></p>
-        <p>To help diagnose an issue, include your platform, CryptoBeam version and build, the affected provider or wallet source, and the exact error wording you see.</p>
-        <aside class="safety-note" aria-label="Credential safety warning">
-          <strong>Protect your credentials.</strong>
-          <p>CryptoBeam support will never ask for your wallet seed phrase or private keys. Never email seed phrases, private keys, or API secrets. Do not send an API secret unless a separately approved secure support process specifically requires it.</p>
-        </aside>
-      </div>
+      <h2 id="contact-support">Contact</h2>
+      <p>Email CryptoBeam support at:</p>
+      <p><a class="email-link" href="mailto:support@caffeinateddad.dev">support@caffeinateddad.dev</a></p>
+      <p>To help diagnose an issue, include your platform, CryptoBeam version and build, the affected provider or wallet source, and the exact error wording you see.</p>
+      <aside class="safety-note" aria-label="Credential safety warning">
+        <strong>Protect your credentials.</strong>
+        <p>CryptoBeam support will never ask for your wallet seed phrase or private keys. Never email seed phrases, private keys, or API secrets. Do not send an API secret unless a separately approved secure support process specifically requires it.</p>
+      </aside>
     </section>
 
     <section class="content-section" aria-labelledby="troubleshooting">
@@ -57,20 +55,18 @@
         <li>Open Settings and confirm that the affected provider credentials are present and current.</li>
         <li>For an exchange connection, confirm that its API key has read-only balance permissions.</li>
         <li>Quit and reopen CryptoBeam, then try the refresh again.</li>
-        <li>Use <strong>Reset This Device</strong> only if you intend to clear this installation's local settings, cached portfolio presentation, downloaded logos, and local-only credentials. It preserves synchronized credentials and wallets, local price history, and the macOS app-owned wallet backup.</li>
+        <li>Use <strong>Reset This Device</strong> (<strong>Reset Setup</strong> on iPhone and iPad) only if you intend to clear this installation's local settings, cached portfolio presentation, staking reward history, downloaded logos and NFT images, and local-only credentials. It preserves synchronized credentials and wallets, local price history, and the macOS app-owned wallet backup.</li>
       </ol>
       <p>If the problem continues, contact support with the details listed above. Do not use <strong>Erase Synced &amp; Local Data</strong> as a routine troubleshooting step.</p>
     </section>
 
     <section class="content-section" aria-labelledby="provider-access">
       <h2 id="provider-access">Provider access</h2>
-      <div class="card">
-        <ul>
-          <li><strong>Kraken:</strong> enable only read/query access needed to view balances, including Query Funds. Never enable withdrawal access for CryptoBeam.</li>
-          <li><strong>Coinbase:</strong> use view/read-only access.</li>
-          <li><strong>All exchanges:</strong> CryptoBeam does not need Trade, Transfer, or Withdraw permissions.</li>
-        </ul>
-      </div>
+      <ul>
+        <li><strong>Kraken:</strong> enable only read/query access needed to view balances, including Query Funds. Never enable withdrawal access for CryptoBeam.</li>
+        <li><strong>Coinbase:</strong> use view/read-only access.</li>
+        <li><strong>All exchanges:</strong> CryptoBeam does not need Trade, Transfer, or Withdraw permissions.</li>
+      </ul>
     </section>
 
     <section class="content-section" aria-labelledby="version-build">
@@ -83,11 +79,12 @@
       <p>CryptoBeam has no analytics, ads, or tracking. For complete details about local storage, iCloud synchronization, provider requests, and deletion controls, read the <a href="../privacy/">CryptoBeam Privacy Policy</a>.</p>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div><p class="footer-name"><a href="/">Caffeinated Dad LLC</a></p><p>Lincoln, Nebraska</p></div>
-    <nav class="footer-nav" aria-label="Product links"><a href="/">Home</a><a href="/cryptobeam/">CryptoBeam</a><a href="/cryptobeam/privacy/">Privacy</a><a href="/cryptobeam/support/">Support</a></nav>
-    <nav class="footer-nav" aria-label="Social links"><a href="https://x.com/CaffDadDev">X</a><a href="https://www.facebook.com/profile.php?id=61594080151848">Facebook</a><a href="https://www.instagram.com/caffdaddev/">Instagram</a></nav>
+  <footer class="site-footer wrap">
+    <p>Caffeinated Dad LLC, Lincoln, Nebraska</p>
+    <div class="footer-links">
+      <nav class="site-nav" aria-label="Product links"><a href="/cryptobeam/">CryptoBeam</a><a href="/cryptobeam/privacy/">Privacy</a><a href="/cryptobeam/support/">Support</a></nav>
+      <nav class="site-nav" aria-label="Social links"><a href="https://x.com/CaffDadDev">X</a><a href="https://www.facebook.com/profile.php?id=61594080151848">Facebook</a><a href="https://www.instagram.com/caffdaddev/">Instagram</a></nav>
+    </div>
   </footer>
 </body>
 </html>
