@@ -260,3 +260,32 @@ Evidence/Source.
   (SHA-256 `0637ebacbf2795da8c5541c1174f43ad224a5e1a085f295fe628d179f3bfa653`)
   for the adoption; R17, decided by the owner on 2026-10-26, for removing
   both files; approved as this record in gate R19.
+
+## D-CDW-013 — The site has its own 404 page and security headers, and runs no scripts
+
+- Date: 2026-12-27
+- Status: Active
+- Decision: unknown and excluded paths return status 404 with the site's own
+  page, `404.html`, through `not_found_handling` "404-page" in
+  `wrangler.jsonc`. `_headers`, which Cloudflare reads and never serves, sends
+  a content security policy, `nosniff`, a referrer policy, a permissions
+  policy and a framing ban; files under `/assets/` carry no content security
+  policy, so an image opened on its own still displays. The pages set no
+  cookies, run no scripts and load nothing from other sites. The security
+  policy blocks scripts, forms and outside resources, and the Terms of Use
+  page tells visitors there are no cookies, ads, scripts or trackers. Adding
+  any of these therefore needs its own approval, and the same gate updates
+  `_headers` and the terms page to match. Every page a visitor should find is
+  listed in `sitemap.xml`, and `robots.txt` allows every crawler.
+- Rationale: a review against a public launch checklist on 2026-12-27 found an
+  empty 404, no terms page and no sitemap. A blank page is a dead end for
+  visitors, and the headers cost nothing on a site without scripts. Traffic
+  statistics come from Cloudflare without any code on the pages.
+- Supersedes: D-CDW-011 in part, for the empty 404 body only; D-CDW-011
+  otherwise stays in force.
+- Evidence/Source: PR #13, squash-merged as commit
+  `4ae6ecc4017bdf49a15808f58a1bc704a6c7df63`; R36 report
+  `2026-12-27_17-01-26_Website_R36-Launch-Checklist-Report_v01.txt`
+  (SHA-256 `061e9ef4b0e34bebec72e0de041b0ea57c54d5521dd04407b209dbc88ea543c8`)
+  for the live checks; the owner's approvals of R35 and R36 on 2026-12-27;
+  approved as this record in gate R37.
